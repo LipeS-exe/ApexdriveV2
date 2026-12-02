@@ -1,0 +1,395 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\controllers\\marcascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\controllers\\marcascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\dtos\\clientedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\dtos\\clientedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\dtos\\marcadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\dtos\\marcadtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\controllers\\clientescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\repositories\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\repositories\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\dtos\\veiculodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\dtos\\veiculodtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\controllers\\vendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\controllers\\vendascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\controllers\\veiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\controllers\\veiculoscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\repositories\\interfaces\\imarcarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\repositories\\interfaces\\imarcarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\models\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\models\\marca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\repositories\\marcarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\repositories\\marcarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\services\\marcaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\services\\marcaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\services\\clienteservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\services\\interfaces\\imarcaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\services\\interfaces\\imarcaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\migrations\\20261201143442_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\migrations\\20261201143442_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\migrations\\appdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|c:\\users\\usu\u00E1rio\\documents\\faculdade\\trabalho - desenvolvimento full stack\\vendaveiculos\\vendaveiculos.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7F0D7113-BB31-2DE6-71E3-40783F97AA6E}|VendaVeiculos.Api\\VendaVeiculos.Api.csproj|solutionrelative:vendaveiculos.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Repositories\\Interfaces\\IClienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:50:49.324Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VeiculoDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\DTOs\\VeiculoDtos.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\DTOs\\VeiculoDtos.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\DTOs\\VeiculoDtos.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\DTOs\\VeiculoDtos.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:46:06.73Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VendasController.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\VendasController.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Controllers\\VendasController.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\VendasController.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Controllers\\VendasController.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAswB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:41:33.005Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VeiculosController.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\VeiculosController.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Controllers\\VeiculosController.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\VeiculosController.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Controllers\\VeiculosController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAiwBkAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:40:51.156Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MarcasController.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\MarcasController.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Controllers\\MarcasController.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\MarcasController.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Controllers\\MarcasController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA9wB8AAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T01:05:27.964Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "IMarcaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Repositories\\Interfaces\\IMarcaRepository.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Repositories\\Interfaces\\IMarcaRepository.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Repositories\\Interfaces\\IMarcaRepository.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Repositories\\Interfaces\\IMarcaRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA/wAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:57:54.091Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MarcaDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\DTOs\\MarcaDtos.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\DTOs\\MarcaDtos.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\DTOs\\MarcaDtos.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\DTOs\\MarcaDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T00:55:41.651Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IMarcaService.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Services\\Interfaces\\IMarcaService.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Services\\Interfaces\\IMarcaService.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Services\\Interfaces\\IMarcaService.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Services\\Interfaces\\IMarcaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T23:19:34.184Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T23:17:43.092Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MarcaService.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Services\\MarcaService.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Services\\MarcaService.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Services\\MarcaService.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Services\\MarcaService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAmwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:54:02.114Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientesController.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\ClientesController.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Controllers\\ClientesController.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Controllers\\ClientesController.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Controllers\\ClientesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAApwA0AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:53:17.46Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\appsettings.json",
+              "RelativeToolTip": "VendaVeiculos.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T15:24:57.51Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AppDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Migrations\\AppDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAYwBkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:21:26.158Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "20261201143442_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Migrations\\20261201143442_InitialCreate.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Migrations\\20261201143442_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Migrations\\20261201143442_InitialCreate.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Migrations\\20261201143442_InitialCreate.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:21:22.558Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClienteDtos.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\DTOs\\ClienteDtos.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\DTOs\\ClienteDtos.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\DTOs\\ClienteDtos.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\DTOs\\ClienteDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:19:48.284Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClienteService.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Services\\ClienteService.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Services\\ClienteService.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Services\\ClienteService.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Services\\ClienteService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:18:00.743Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Models\\Cliente.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Models\\Cliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:16:54.518Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Marca.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Models\\Marca.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Models\\Marca.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Models\\Marca.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Models\\Marca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T15:16:52.948Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "VendaVeiculos.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-01T14:36:20.248Z",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Program.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Program.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Program.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAqwBkAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T14:30:52.616Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MarcaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Repositories\\MarcaRepository.cs",
+              "RelativeDocumentMoniker": "VendaVeiculos.Api\\Repositories\\MarcaRepository.cs",
+              "ToolTip": "C:\\Users\\Usu\u00E1rio\\Documents\\FACULDADE\\TRABALHO - DESENVOLVIMENTO FULL STACK\\VendaVeiculos\\VendaVeiculos.Api\\Repositories\\MarcaRepository.cs",
+              "RelativeToolTip": "VendaVeiculos.Api\\Repositories\\MarcaRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAIA/wBQAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T14:05:07.913Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
